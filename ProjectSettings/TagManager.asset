@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ground
+  - Enemy
+  - FxTemporaire
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Wall
+  - Enemy
+  - OneWayPlatform
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Sky1
+    uniqueID: 4071383921
+    locked: 0
+  - name: Sky2
+    uniqueID: 3626129409
+    locked: 0
+  - name: Sky3
+    uniqueID: 1200522945
+    locked: 0
+  - name: Sky4
+    uniqueID: 2469134579
+    locked: 0
+  - name: Background
+    uniqueID: 3421257215
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Details
+    uniqueID: 3597815963
+    locked: 0
+  - name: Foreground
+    uniqueID: 1873022879
+    locked: 0
+  - name: Enemy
+    uniqueID: 1791495021
+    locked: 0
+  - name: Player
+    uniqueID: 1045369361
+    locked: 0
+  - name: Objects
+    uniqueID: 3106250429
+    locked: 0
+  - name: Ground
+    uniqueID: 2668368595
+    locked: 0
+  - name: Border
+    uniqueID: 1638827799
+    locked: 0
+  m_RenderingLayers:
+  - Default
